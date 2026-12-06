@@ -56,5 +56,5 @@ SXSW 2025 · DDX Dubai 2025 · DDX San Diego 2024 · DDX Munich 2024: *Leading D
  
 ---
  
-<sub>My code is in private repositories. I can walk through any of it on request.</sub>
+<sub>My code is in private repositories.</sub>
  
