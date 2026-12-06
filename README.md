@@ -1,10 +1,10 @@
 ## Liliia Kujda
  
-Designer, design leader and builder. I design products and write the code that ships them.
+Designer, design leader and builder. 
  
 [liliia.co](https://www.liliia.co) · [LinkedIn](https://www.linkedin.com/in/liliia/) · United States
  
-I've spent 20 years watching where people get lost in products: a menu with too many doors, or a label that means two things. Now I design for both humans and agents, because they get lost in the same places.
+I design for both humans and agents, because they get lost in the same places.
  
 ---
  
