@@ -2,7 +2,7 @@
  
 Designer, design leader and builder. I design products and write the code that ships them.
  
-[liliia.co](https://www.liliia.co) · [LinkedIn](https://www.linkedin.com/in/liliia/) · Austin, TX
+[liliia.co](https://www.liliia.co) · [LinkedIn](https://www.linkedin.com/in/liliia/) · United States
  
 I've spent 20 years watching where people get lost in products: a menu with too many doors, or a label that means two things. Now I design for both humans and agents, because they get lost in the same places.
  
@@ -32,8 +32,15 @@ A few principles guide it:
 - **Design OS:** I built FC's design language and internal platform for interaction, motion, sound and brand patterns. It is used across console, PC, mobile and companion web by five product verticals, and it enforces licensing and localization constraints at the system level rather than in review.
 - **AI-native experience:** I defined the human–AI interaction principles, the architecture and the data schema for an agent layer that decides what to automate, what to recommend and what the player approves. The work is funded and in development.
 - **AI-assisted prototyping:** I rolled out a workflow in Claude Code that cut the time from idea to playable prototype from weeks to days.
- 
-**Earlier:** Head of Design & UX at Fitplan · Head of Design Foundations at HomeAway & VRBO, where I designed partner tools for listings, calendars, permissions and payouts · founder of O'Liliia, a design studio.
+
+---
+
+### Earlier
+
+- **Fitplan — Head of Design & UX, 2018–2019.** Redesigned the whole mobile app for a subscription fitness product with 3.4M+ users, and started its design system and research practice.
+- **HomeAway & VRBO — Head of Design Foundations, 2016–2018.** Owned the global design language and the partner tools hosts use for listings, calendars, permissions and payouts.
+- **O'Liliia — Founder, 2013–2016.** Ran a design studio for clients in the US, UK and EU, including NYU, ABC Network and the Jamie Oliver Foundation.
+- **TemplateMonster — Manager, 2005–2013.** Designed around 1,000 web products sold through a global marketplace, and led a product team.
  
 ---
  
