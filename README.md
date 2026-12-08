@@ -26,10 +26,10 @@ An AI design-review tool that works inside Figma. It turns design critique into 
  
 **EA SPORTS FC — Senior Director, Experience Design (2019–present).** FC has 150 million players, five platforms and 21 languages. Behind the game is a live data platform: more than 20,000 licensed player items whose attributes follow real-world performance, 50+ ways to play, roughly 2,000 screens and six content drops a week. I lead the 55-person organization that designs it.
  
-- **FC 24 navigation:** I led the end-to-end redesign of the navigation architecture and front end. Main-menu conversion rose 11% and D7 retention rose 2%. I'm the sole inventor on US Patent 12,608,119 B2, which covers one interaction model across gamepad, touch and cloud-streamed input.
-- **Design OS:** I built FC's design language and internal platform for interaction, motion, sound and brand patterns. It is used across console, PC, mobile and companion web by five product verticals, and it enforces licensing and localization constraints at the system level rather than in review.
-- **AI-native experience:** I defined the human–AI interaction principles, the architecture and the data schema for an agent layer that decides what to automate, what to recommend and what the player approves. The work is funded and in development.
-- **AI-assisted prototyping:** I rolled out a workflow in Claude Code that cut the time from idea to playable prototype from weeks to days.
+- **FC 24 navigation:** led the end-to-end redesign of the navigation architecture and front end. Main-menu conversion rose 11% and D7 retention rose 2%. I'm the sole inventor on US Patent 12,608,119 B2, which covers one interaction model across gamepad, touch and cloud-streamed input.
+- **Design OS:** built FC's design language and internal platform for interaction, motion, sound and brand patterns. It is used across console, PC, mobile and companion web by five product verticals, and it enforces licensing and localization constraints at the system level rather than in review.
+- **AI-native experience:** defined the human–AI interaction principles, the architecture and the data schema for an agent layer that decides what to automate, what to recommend and what the player approves. The work is funded and in development.
+- **AI-assisted prototyping:** rolled out a workflow in Claude Code that cut the time from idea to playable prototype from weeks to days.
 
 ---
 
