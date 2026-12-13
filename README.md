@@ -10,7 +10,7 @@ I design for both humans and agents, because they get lost in the same places.
  
 ### DesignEval — Founding Partner, Aug 2026 – present
  
-An AI design-review tool that works inside Figma. It turns design critique into clear, specific feedback a team can discuss and act on. It grew out of a review method I've used by hand for years. I'm the designer and product owner, and I built it myself, end to end, in code.
+An AI design-review tool that works inside Figma. It turns design critique into clear, specific feedback a team can discuss and act on. 
  
  A few principles guide it:
  
