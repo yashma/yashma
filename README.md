@@ -8,22 +8,6 @@ I design for both humans and agents, because they get lost in the same places.
  
 ---
  
-### DesignEval — Founding Partner, Aug 2026 – present
- 
-An AI design-review tool that works inside Figma. It turns design critique into clear, specific feedback a team can discuss and act on. 
- 
- A few principles guide it:
- 
-- **The designer decides.** The AI proposes, and a person accepts or dismisses each suggestion.
-- **Every point explains itself.** Feedback says why something matters and points to the exact place it refers to.
-- **Critique is a conversation.** Feedback stays where the team works, so people can talk it through together.
- 
-`TypeScript` `Figma Plugin API` `Cloudflare`
- 
----
- 
-### Before DesignEval
- 
 **EA SPORTS FC — Senior Director, Experience Design (2019 – present).** 
 
 FC has 150 million players, five platforms and 21 languages. Behind the game is a live data platform: more than 20,000 licensed player items whose attributes follow real-world performance, 50+ ways to play, roughly 2,000 screens and six content drops a week. I lead the 55-person organization that designs it.
